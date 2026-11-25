@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>政治人物關鍵字分類資料庫</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="top"><span>POLITICAL KEYWORD DATABASE</span><span class="status">研究雛形 V2</span></div>
+  <div class="hero-copy"><p class="eyebrow">比較研究平台</p><h1>政治人物造神現象<br><em>關鍵字分類資料庫</em></h1>
+  <p>沈伯洋 × 韓國瑜｜五階段分類・正面與負面關鍵字整理</p></div>
+</header>
+<main>
+  <section class="intro">
+    <div><span class="eyebrow dark">RESEARCH FRAMEWORK</span><h2>選擇研究階段</h2><p>點選任一階段，即可查看該階段已收集的全部關鍵字，並依正面、負面分類。</p></div>
+    <div class="stage-grid" id="stageTabs">
+      <button class="stage active" data-stage="1"><b>01</b><span>口號塑造</span></button>
+      <button class="stage" data-stage="2"><b>02</b><span>個人行銷</span></button>
+      <button class="stage" data-stage="3"><b>03</b><span>政策論述</span></button>
+      <button class="stage" data-stage="4"><b>04</b><span>情感動員</span></button>
+      <button class="stage" data-stage="5"><b>05</b><span>新媒體行銷</span></button>
+    </div>
+  </section>
+
+  <section class="workspace">
+    <div class="workspace-head">
+      <div><span class="eyebrow dark" id="stageNo">STAGE 01</span><h2 id="stageTitle">第一階段｜口號塑造</h2><p id="stageDesc">整理政治人物如何透過口號、標語與簡短語言建立辨識度。</p></div>
+      <div class="total"><strong id="totalCount">0</strong><span>筆關鍵字</span></div>
+    </div>
+
+    <section class="toolbar">
+      <div class="search"><span>⌕</span><input id="search" type="search" placeholder="搜尋目前階段的關鍵字…"><button id="clear" type="button">清除</button></div>
+      <label class="person-filter">人物
+        <select id="personFilter"><option value="all">全部人物</option><option>沈伯洋</option><option>韓國瑜</option><option>共同／未指定</option></select>
+      </label>
+    </section>
+
+    <div class="columns">
+      <section class="keyword-panel positive">
+        <div class="panel-heading"><div class="symbol">＋</div><div><h3>正面關鍵字</h3><p>正向形象、正面訴求或支持性描述</p></div><span class="count" id="positiveCount">0</span></div>
+        <div class="keyword-list" id="positiveList"></div>
+        <p class="empty" id="positiveEmpty">目前尚未新增正面關鍵字</p>
+      </section>
+      <section class="keyword-panel negative">
+        <div class="panel-heading"><div class="symbol">－</div><div><h3>負面關鍵字</h3><p>負向形象、爭議訴求或批判性描述</p></div><span class="count" id="negativeCount">0</span></div>
+        <div class="keyword-list" id="negativeList"></div>
+        <p class="empty" id="negativeEmpty">目前尚未新增負面關鍵字</p>
+      </section>
+    </div>
+    <p class="classification-note">分類依照研究團隊的分析定義；請保留關鍵字的來源與判斷依據，避免將分類直接視為客觀事實。</p>
+  </section>
+
+  <section class="add-section">
+    <div class="add-heading"><div><span class="eyebrow dark">ADD YOUR DATA</span><h2>新增關鍵字</h2><p>由組員自行輸入蒐集到的關鍵字，並指定階段、人物及正負面分類。</p></div><span class="add-icon">＋</span></div>
+    <form id="addForm">
+      <div class="form-grid">
+        <label>研究階段<select id="formStage"><option value="1">第一階段｜口號塑造</option><option value="2">第二階段｜個人行銷</option><option value="3">第三階段｜政策論述</option><option value="4">第四階段｜情感動員</option><option value="5">第五階段｜新媒體行銷</option></select></label>
+        <label>人物<select id="formPerson"><option>共同／未指定</option><option>沈伯洋</option><option>韓國瑜</option></select></label>
+        <label>關鍵字<input id="formKeyword" required maxlength="50" placeholder="輸入關鍵字"></label>
+        <label>分類<select id="formSentiment"><option value="positive">正面</option><option value="negative">負面</option></select></label>
+      </div>
+      <label class="note-label">補充說明（選填）<input id="formNote" maxlength="180" placeholder="簡單記錄這個關鍵字的意義或蒐集備註"></label>
+      <div class="form-bottom"><span id="formMessage">新增後會出現在所屬階段的分類清單。</span><button type="submit">＋ 新增關鍵字</button></div>
+    </form>
+  </section>
+
+  <section class="all-summary">
+    <div><span class="eyebrow dark">DATABASE OVERVIEW</span><h2>五階段資料總覽</h2><p>快速查看各階段目前累積的關鍵字數量。</p></div>
+    <div class="summary-grid" id="summary"></div>
+  </section>
+  <footer><span>政治人物關鍵字分類資料庫</span><span>Prototype V2 · GitHub Pages</span></footer>
+</main>
+<script src="script.js"></script>
+</body></html>
