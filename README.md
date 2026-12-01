@@ -1,0 +1,1 @@
+V3：將 index.html、style.css、script.js、data.js 上傳至 GitHub 根目錄。資料預載，分類修改僅本機保存；V2 本機資料不會自動移轉。PDF 自動拆詞，請核對原表，附錄不計入五階段。
